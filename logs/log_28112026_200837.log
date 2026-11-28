@@ -1,0 +1,21 @@
+2026-11-28 20:08:43,356 INFO talento_tech - Iniciando prueba de login
+2026-11-28 20:08:43,897 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-28 20:08:43,901 INFO talento_tech - Login exitoso
+2026-11-28 20:08:52,774 INFO talento_tech - Iniciando prueba de login
+2026-11-28 20:08:53,163 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-28 20:08:53,208 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_login.py", line 36, in test_login
+    assert "Epic Sadface" in login_page.obtener_mensaje_error()
+AssertionError: assert 'Epic Sadface' in 'Epic sadface: Username and password do not match any user in this service'
+ +  where 'Epic sadface: Username and password do not match any user in this service' = obtener_mensaje_error()
+ +    where obtener_mensaje_error = <pages.login_page.LoginPage object at 0x000001F5986D83E0>.obtener_mensaje_error
+2026-11-28 20:09:02,177 INFO talento_tech - Iniciando prueba de login
+2026-11-28 20:09:03,141 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-28 20:09:03,164 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_login.py", line 36, in test_login
+    assert "Epic Sadface" in login_page.obtener_mensaje_error()
+AssertionError: assert 'Epic Sadface' in 'Epic sadface: Username and password do not match any user in this service'
+ +  where 'Epic sadface: Username and password do not match any user in this service' = obtener_mensaje_error()
+ +    where obtener_mensaje_error = <pages.login_page.LoginPage object at 0x000001F5986D9490>.obtener_mensaje_error

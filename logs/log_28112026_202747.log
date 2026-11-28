@@ -1,0 +1,8 @@
+2026-11-28 20:27:52,485 INFO talento_tech - Inicializando la prueba de Inventario
+2026-11-28 20:27:52,485 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-28 20:27:52,865 INFO talento_tech - Sesion iniciada correctamente
+2026-11-28 20:27:52,867 INFO talento_tech - Productos de la pagina web capturados
+2026-11-28 20:27:52,867 INFO talento_tech - Prueba de cantidad de productos validada
+2026-11-28 20:27:52,883 INFO talento_tech - Prueba de integradad de la informacion de los productos validada
+2026-11-28 20:27:52,889 INFO talento_tech - Prueba de visibilidad del menu en la pagina validada
+2026-11-28 20:27:52,898 INFO talento_tech - Prueba de visibilidad del filtro en la pagina validada
