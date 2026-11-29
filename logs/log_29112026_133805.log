@@ -1,0 +1,27 @@
+2026-11-29 13:38:06,753 ERROR talento_tech - Error durante la prueba de API test_crear_usuario
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_api.py", line 65, in test_crear_usuario
+    assert "eail" in data
+AssertionError: assert 'eail' in {'email': 'jose.montezuma@bue.edu.ar', 'first_name': 'Jose', 'last_name': 'Montezuma', 'job': 'Instructor', 'id': '842', 'createdAt': '2026-11-29T16:38:12.424Z', 'support': {'url': 'https://reqres.in/go/clerk', 'text': 'Your AI coding agent can add authentication and user management to your app with Clerk. Point it to clerk.com/SKILL.md and get building.', 'sponsored_by': 'Clerk'}, '_meta': {'powered_by': 'ReqRes', 'docs_url': 'https://reqres.in/docs', 'upgrade_url': 'https://app.reqres.in/upgrade', 'example_url': 'https://reqres.in/docs#example-app', 'variant': 'v1_b', 'message': 'This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.', 'cta': {'label': 'Get started', 'url': 'https://app.reqres.in/upgrade'}, 'context': 'legacy_success', 'persisted': False, 'persistence': 'Demo endpoints echo writes without saving them. For data that persists, create a free project with POST https://reqres.in/api/projects/sandbox (no signup).'}}
+2026-11-29 13:38:06,873 ERROR talento_tech - Error durante la prueba de API test_eliminar_usuario
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_api.py", line 84, in test_eliminar_usuario
+    response = requests.delete(url,headrs=headers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\joaqu\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\api.py", line 180, in delete
+    return request("delete", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\joaqu\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Session.request() got an unexpected keyword argument 'headrs'
+2026-11-29 13:38:12,072 INFO talento_tech - Inicializando la prueba de carrito
+2026-11-29 13:38:12,072 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:38:12,889 INFO talento_tech - Sesion iniciada correctamente
+2026-11-29 13:38:12,889 INFO talento_tech - Ingresando a la pagina de inventario
+2026-11-29 13:38:12,889 INFO talento_tech - Leyendo el primer producto del JSON
+2026-11-29 13:38:12,889 INFO talento_tech - Agregando producto del JSON al carrito
+2026-11-29 13:38:13,052 INFO talento_tech - Prueba de contador de carrito validad
+2026-11-29 13:38:13,052 INFO talento_tech - Ir a la pagina del carrito
+2026-11-29 13:38:13,188 INFO talento_tech - Prueba del nombre del producto en carrito contra JSON validada
+2026-11-29 13:38:13,215 INFO talento_tech - Prueba del precio del producto en carrito contra JSON validada

@@ -1,0 +1,33 @@
+2026-11-29 13:31:02,520 INFO talento_tech - Inicializando la prueba de carrito
+2026-11-29 13:31:02,520 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:31:03,383 INFO talento_tech - Sesion iniciada correctamente
+2026-11-29 13:31:03,383 INFO talento_tech - Ingresando a la pagina de inventario
+2026-11-29 13:31:03,383 INFO talento_tech - Leyendo el primer producto del JSON
+2026-11-29 13:31:03,383 INFO talento_tech - Agregando producto del JSON al carrito
+2026-11-29 13:31:03,514 INFO talento_tech - Prueba de contador de carrito validad
+2026-11-29 13:31:03,515 INFO talento_tech - Ir a la pagina del carrito
+2026-11-29 13:31:03,591 INFO talento_tech - Prueba del nombre del producto en carrito contra JSON validada
+2026-11-29 13:31:03,598 INFO talento_tech - Prueba del precio del producto en carrito contra JSON validada
+2026-11-29 13:31:12,341 INFO talento_tech - Inicializando la prueba de Inventario
+2026-11-29 13:31:12,341 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:31:12,709 INFO talento_tech - Sesion iniciada correctamente
+2026-11-29 13:31:12,711 INFO talento_tech - Productos de la pagina web capturados
+2026-11-29 13:31:12,711 INFO talento_tech - Prueba de cantidad de productos validada
+2026-11-29 13:31:12,739 ERROR talento_tech - Error durante la prueba de Inventario
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_inventory.py", line 22, in test_inventory
+    assert inventory_page.obtener_nombre_primer_producto() == "Sauce Lbs Backpack"
+AssertionError: assert 'Sauce Labs Backpack' == 'Sauce Lbs Backpack'
+  
+  [0m[91m- Sauce Lbs Backpack[39;49;00m[90m[39;49;00m
+  [92m+ Sauce Labs Backpack[39;49;00m[90m[39;49;00m
+  ?        +[90m[39;49;00m
+2026-11-29 13:31:21,775 INFO talento_tech - Iniciando prueba de login
+2026-11-29 13:31:21,775 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:31:22,292 INFO talento_tech - Login exitoso
+2026-11-29 13:31:31,084 INFO talento_tech - Iniciando prueba de login
+2026-11-29 13:31:31,084 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:31:31,480 INFO talento_tech - Prueba de mensaje de error valida
+2026-11-29 13:31:40,235 INFO talento_tech - Iniciando prueba de login
+2026-11-29 13:31:40,235 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:31:41,148 INFO talento_tech - Prueba de mensaje de error valida

@@ -1,0 +1,6 @@
+2026-11-29 13:34:06,390 ERROR talento_tech - Error durante la prueba de API test_obtener_usuario
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_api.py", line 29, in test_obtener_usuario
+    assert "id" in data["dta"]
+                   ~~~~^^^^^^^
+KeyError: 'dta'

@@ -1,0 +1,16 @@
+2026-11-29 13:36:01,714 ERROR talento_tech - Error durante la prueba de API test_obtener_usuario
+Traceback (most recent call last):
+  File "D:\TalentoTech\pre-entrega-automation-testing-Joaquin-Caballero\tests\test_api.py", line 29, in test_obtener_usuario
+    assert "id" in data["dta"]
+                   ~~~~^^^^^^^
+KeyError: 'dta'
+2026-11-29 13:36:08,146 INFO talento_tech - Inicializando la prueba de carrito
+2026-11-29 13:36:08,146 INFO talento_tech - Pagina abierta correctamente e ingreso de credenciales
+2026-11-29 13:36:08,961 INFO talento_tech - Sesion iniciada correctamente
+2026-11-29 13:36:08,961 INFO talento_tech - Ingresando a la pagina de inventario
+2026-11-29 13:36:08,962 INFO talento_tech - Leyendo el primer producto del JSON
+2026-11-29 13:36:08,962 INFO talento_tech - Agregando producto del JSON al carrito
+2026-11-29 13:36:09,095 INFO talento_tech - Prueba de contador de carrito validad
+2026-11-29 13:36:09,095 INFO talento_tech - Ir a la pagina del carrito
+2026-11-29 13:36:09,168 INFO talento_tech - Prueba del nombre del producto en carrito contra JSON validada
+2026-11-29 13:36:09,175 INFO talento_tech - Prueba del precio del producto en carrito contra JSON validada
